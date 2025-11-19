@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cybersecurity Career Roadmap - Fresher to Professional</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .nav-tabs {
+            display: flex;
+            background: #f8f9fa;
+            border-bottom: 3px solid #667eea;
+            overflow-x: auto;
+        }
+
+        .nav-tab {
+            padding: 20px 30px;
+            cursor: pointer;
+            border: none;
+            background: transparent;
+            font-size: 1.1em;
+            font-weight: 600;
+            color: #666;
+            transition: all 0.3s;
+            white-space: nowrap;
+        }
+
+        .nav-tab:hover {
+            background: #e9ecef;
+            color: #667eea;
+        }
+
+        .nav-tab.active {
+            background: white;
+            color: #667eea;
+            border-bottom: 3px solid #667eea;
+            margin-bottom: -3px;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.5s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .phase {
+            margin-bottom: 40px;
+            border-left: 4px solid #667eea;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .phase::before {
+            content: '';
+            position: absolute;
+            left: -8px;
+            top: 0;
+            width: 12px;
+            height: 12px;
+            background: #667eea;
+            border-radius: 50%;
+        }
+
+        .phase-title {
+            font-size: 1.8em;
+            color: #1e3c72;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .phase-duration {
+            font-size: 0.5em;
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: normal;
+        }
+
+        .skill-category {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 20px;
+            border: 2px solid #e9ecef;
+            transition: all 0.3s;
+        }
+
+        .skill-category:hover {
+            border-color: #667eea;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2);
+        }
+
+        .skill-category h3 {
+            color: #2a5298;
+            margin-bottom: 15px;
+            font-size: 1.4em;
+        }
+
+        .skill-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .skill-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .skill-item strong {
+            color: #1e3c72;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .project-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .project-card h3 {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+
+        .project-card ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .project-card li {
+            margin-bottom: 8px;
+        }
+
+        .job-role {
+            background: white;
+            border: 2px solid #667eea;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 20px;
+            transition: all 0.3s;
+        }
+
+        .job-role:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+        }
+
+        .job-role h3 {
+            color: #1e3c72;
+            font-size: 1.6em;
+            margin-bottom: 10px;
+        }
+
+        .salary-range {
+            background: #667eea;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .cert-card {
+            background: #f8f9fa;
+            border-left: 5px solid #28a745;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+
+        .cert-card h4 {
+            color: #28a745;
+            margin-bottom: 10px;
+        }
+
+        .resource-section {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        .resource-section h3 {
+            color: #856404;
+            margin-bottom: 15px;
+        }
+
+        .resource-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 15px;
+        }
+
+        .resource-item {
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #ffc107;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+        }
+
+        .timeline-item {
+            margin-bottom: 30px;
+            padding-left: 50px;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 15px;
+            top: 0;
+            bottom: -30px;
+            width: 2px;
+            background: #667eea;
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            left: 10px;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            background: #667eea;
+            border-radius: 50%;
+            border: 3px solid white;
+            box-shadow: 0 0 0 2px #667eea;
+        }
+
+        .timeline-item:last-child::before {
+            display: none;
+        }
+
+        .highlight-box {
+            background: #d4edda;
+            border-left: 5px solid #28a745;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+
+        .highlight-box h3 {
+            color: #155724;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+
+            .nav-tab {
+                padding: 15px 20px;
+                font-size: 1em;
+            }
+
+            .content {
+                padding: 20px;
+            }
+
+            .skill-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🛡️ Cybersecurity Career Roadmap</h1>
+            <p>Your Complete Guide from Beginner to Cybersecurity Professional</p>
+        </header>
+
+        <div class="nav-tabs">
+            <button class="nav-tab active" onclick="showTab('roadmap')">📍 Learning Roadmap</button>
+            <button class="nav-tab" onclick="showTab('skills')">💼 Required Skills</button>
+            <button class="nav-tab" onclick="showTab('projects')">🔨 Hands-On Projects</button>
+            <button class="nav-tab" onclick="showTab('jobs')">🎯 Job Roles</button>
+            <button class="nav-tab" onclick="showTab('certifications')">📜 Certifications</button>
+            <button class="nav-tab" onclick="showTab('resources')">📚 Resources</button>
+        </div>
+
+        <div class="content">
+            <!-- ROADMAP TAB -->
+            <div id="roadmap" class="tab-content active">
+                <div class="highlight-box">
+                    <h3>🎯 Your Journey Overview</h3>
+                    <p>This roadmap is designed to take you from zero to job-ready in 6-12 months with consistent effort. Focus on hands-on practice and building a strong portfolio.</p>
+                </div>
+
+                <div class="phase">
+                    <h2 class="phase-title">Phase 1: Foundation <span class="phase-duration">2-3 Months</span></h2>
+                    
+                    <div class="skill-category">
+                        <h3>🖥️ Computer Fundamentals</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <strong>Operating Systems</strong>
+                                Linux (Ubuntu/Kali), Windows, Command Line (Bash, PowerShell)
+                            </div>
+                            <div class="skill-item">
+                                <strong>Networking Basics</strong>
+                                TCP/IP, DNS, HTTP/HTTPS, Ports, Protocols
+                            </div>
+                            <div class="skill-item">
+                                <strong>Programming</strong>
+                                Python (essential), Bash scripting, Basic understanding of C/C++
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>🌐 Networking Deep Dive</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <strong>OSI Model</strong>
+                                All 7 layers and their functions
+                            </div>
+                            <div class="skill-item">
+                                <strong>Network Protocols</strong>
+                                TCP, UDP, ICMP, ARP, DHCP, FTP, SSH, Telnet
+                            </div>
+                            <div class="skill-item">
+                                <strong>Network Tools</strong>
+                                Wireshark, tcpdump, nmap, netcat
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="phase">
+                    <h2 class="phase-title">Phase 2: Core Security Concepts <span class="phase-duration">2-3 Months</span></h2>
+                    
+                    <div class="skill-category">
+                        <h3>🔐 Security Fundamentals</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <strong>CIA Triad</strong>
+                                Confidentiality, Integrity, Availability
+                            </div>
+                            <div class="skill-item">
+                                <strong>Cryptography</strong>
+                                Encryption (Symmetric/Asymmetric), Hashing, SSL/TLS, PKI
+                            </div>
+                            <div class="skill-item">
+                                <strong>Authentication</strong>
+                                Password security, MFA, OAuth, SAML, JWT
+                            </div>
+                            <div class="skill-item">
+                                <strong>Security Principles</strong>
+                                Least Privilege, Defense in Depth, Zero Trust
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>🎯 Common Vulnerabilities</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <strong>OWASP Top 10</strong>
+                                SQL Injection, XSS, CSRF, Authentication flaws, etc.
+                            </div>
+                            <div class="skill-item">
+                                <strong>Web Security</strong>
+                                Session management, CORS, Security headers
+                            </div>
+                            <div class="skill-item">
+                                <strong>Network Attacks</strong>
+                                MITM, DDoS, Spoofing, Sniffing
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="phase">
+                    <h2 class="phase-title">Phase 3: Practical Skills <span class="phase-duration">3-4 Months</span></h2>
+                    
+                    <div class="skill-category">
+                        <h3>🔍 Security Testing & Tools</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <strong>Penetration Testing</strong>
+                                Metasploit, Burp Suite, OWASP ZAP, SQLmap
+                            </div>
+                            <div class="skill-item">
+                                <strong>Vulnerability Scanning</strong>
+                                Nessus, OpenVAS, Nikto
+                            </div>
+                            <div class="skill-item">
+                                <strong>Security Monitoring</strong>
+                                SIEM basics, Log analysis, IDS/IPS
+                            </div>
+                            <div class="skill-item">
+                                <strong>Incident Response</strong>
+                                Forensics basics, Malware analysis fundamentals
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>☁️ Modern Security</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <strong>Cloud Security</strong>
+                                AWS/Azure security basics, IAM, Security groups
+                            </div>
+                            <div class="skill-item">
+                                <strong>Container Security</strong>
+                                Docker security, Basic Kubernetes security
+                            </div>
+                            <div class="skill-item">
+                                <strong>DevSecOps</strong>
+                                CI/CD security, SAST/DAST tools
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="phase">
+                    <h2 class="phase-title">Phase 4: Specialization & Job Prep <span class="phase-duration">2-3 Months</span></h2>
+                    
+                    <div class="skill-category">
+                        <h3>🎓 Choose Your Path</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <strong>Offensive Security</strong>
+                                Penetration Testing, Red Teaming, Bug Bounty
+                            </div>
+                            <div class="skill-item">
+                                <strong>Defensive Security</strong>
+                                SOC Analyst, Incident Response, Threat Hunting
+                            </div>
+                            <div class="skill-item">
+                                <strong>Application Security</strong>
+                                Secure coding, Code review, AppSec testing
+                            </div>
+                            <div class="skill-item">
+                                <strong>Cloud Security</strong>
+                                Cloud architecture security, Compliance
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>📝 Job Preparation</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <strong>Portfolio Building</strong>
+                                GitHub projects, Blog posts, CTF achievements
+                            </div>
+                            <div class="skill-item">
+                                <strong>Certifications</strong>
+                                Get at least one entry-level cert (CompTIA Security+, CEH, etc.)
+                            </div>
+                            <div class="skill-item">
+                                <strong>Networking</strong>
+                                LinkedIn, Security conferences, Local meetups
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SKILLS TAB -->
+            <div id="skills" class="tab-content">
+                <div class="highlight-box">
+                    <h3>💼 Essential Skills for Fresher Cybersecurity Jobs</h3>
+                    <p>These are the core competencies employers look for in entry-level cybersecurity candidates.</p>
+                </div>
+
+                <div class="skill-category">
+                    <h3>🔧 Technical Skills (Must Have)</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <h4>1. Operating Systems</h4>
+                            <ul>
+                                <li><strong>Linux:</strong> Command line proficiency, file permissions, user management, package management</li>
+                                <li><strong>Windows:</strong> Active Directory basics, PowerShell, Event Viewer, Registry</li>
+                                <li><strong>Virtualization:</strong> VirtualBox/VMware for lab setup</li>
+                            </ul>
+                        </div>
+
+                        <div class="timeline-item">
+                            <h4>2. Networking</h4>
+                            <ul>
+                                <li>TCP/IP model and OSI model</li>
+                                <li>Subnetting and IP addressing</li>
+                                <li>Common protocols (HTTP, DNS, FTP, SSH, SMTP)</li>
+                                <li>Firewalls, VPNs, and proxy servers</li>
+                                <li>Packet analysis with Wireshark</li>
+                            </ul>
+                        </div>
+
+                        <div class="timeline-item">
+                            <h4>3. Programming & Scripting</h4>
+                            <ul>
+                                <li><strong>Python:</strong> Automation, security tools, exploit development</li>
+                                <li><strong>Bash/PowerShell:</strong> System automation and scripting</li>
+                                <li><strong>SQL:</strong> Database queries and SQL injection understanding</li>
+                                <li><strong>JavaScript:</strong> Understanding web vulnerabilities (XSS, etc.)</li>
+                            </ul>
+                        </div>
+
+                        <div class="timeline-item">
+                            <h4>4. Security Tools</h4>
+                            <ul>
+                                <li><strong>Scanning:</strong> Nmap, Nessus, OpenVAS</li>
+                                <li><strong>Web Testing:</strong> Burp Suite, OWASP ZAP</li>
+                                <li><strong>Exploitation:</strong> Metasploit Framework</li>
+                                <li><strong>Password Cracking:</strong> John the Ripper, Hashcat</li>
+                                <li><strong>Network Analysis:</strong> Wireshark, tcpdump</li>
+                            </ul>
+                        </div>
+
+                        <div class="timeline-item">
+                            <h4>5. Security Concepts</h4>
+                            <ul>
+                                <li>OWASP Top 10 vulnerabilities</li>
+                                <li>Cryptography fundamentals</li>
+                                <li>Authentication and authorization</li>
+                                <li>Security frameworks (NIST, ISO 27001)</li>
+                                <li>Incident response lifecycle</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>🎯 Soft Skills (Equally Important)</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <strong>Problem Solving</strong>
+                            Analytical thinking, debugging, troubleshooting
+                        </div>
+                        <div class="skill-item">
+                            <strong>Communication</strong>
+                            Technical writing, documentation, presenting findings
+                        </div>
+                        <div class="skill-item">
+                            <strong>Continuous Learning</strong>
+                            Staying updated with latest threats and technologies
+                        </div>
+                        <div class="skill-item">
+                            <strong>Attention to Detail</strong>
+                            Spotting anomalies, careful analysis
+                        </div>
+                        <div class="skill-item">
+                            <strong>Ethical Mindset</strong>
+                            Understanding legal and ethical boundaries
+                        </div>
+                        <div class="skill-item">
+                            <strong>Teamwork</strong>
+                            Collaborating with SOC teams, developers, management
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>📊 Knowledge Areas</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <strong>Web Application Security</strong>
+                            XSS, CSRF, SQL Injection, Authentication flaws
+                        </div>
+                        <div class="skill-item">
+                            <strong>Network Security</strong>
+                            Firewalls, IDS/IPS, VPNs, Network segmentation
+                        </div>
+                        <div class="skill-item">
+                            <strong>Malware Analysis</strong>
+                            Basic static and dynamic analysis
+                        </div>
+                        <div class="skill-item">
+                            <strong>Cloud Security</strong>
+                            AWS/Azure security basics, IAM, S3 security
+                        </div>
+                        <div class="skill-item">
+                            <strong>Compliance</strong>
+                            GDPR, PCI-DSS, HIPAA basics
+                        </div>
+                        <div class="skill-item">
+                            <strong>Risk Management</strong>
+                            Risk assessment, vulnerability management
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECTS TAB -->
+            <div id="projects" class="tab-content">
+                <div class="highlight-box">
+                    <h3>🔨 Build Your Portfolio with These Projects</h3>
+                    <p>Hands-on projects are crucial for landing your first job. Document everything on GitHub!</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>🔍 Project 1: Network Scanner Tool</h3>
+                    <p><strong>Difficulty:</strong> Beginner | <strong>Time:</strong> 1-2 weeks</p>
+                    <p><strong>Description:</strong> Build a Python-based network scanner that discovers devices on a network.</p>
+                    <ul>
+                        <li>Scan IP ranges for active hosts</li>
+                        <li>Identify open ports and services</li>
+                        <li>Detect operating systems</li>
+                        <li>Generate reports in HTML/PDF format</li>
+                        <li><strong>Skills:</strong> Python, Networking, Socket programming</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <h3>🌐 Project 2: Vulnerable Web Application</h3>
+                    <p><strong>Difficulty:</strong> Beginner-Intermediate | <strong>Time:</strong> 2-3 weeks</p>
+                    <p><strong>Description:</strong> Create a deliberately vulnerable web app and then secure it.</p>
+                    <ul>
+                        <li>Build a simple web app with common vulnerabilities (SQL injection, XSS, CSRF)</li>
+                        <li>Document each vulnerability</li>
+                        <li>Create exploits for each vulnerability</li>
+                        <li>Implement fixes and security best practices</li>
+                        <li><strong>Skills:</strong> Web development, OWASP Top 10, Secure coding</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <h3>🔐 Project 3: Password Strength Analyzer & Manager</h3>
+                    <p><strong>Difficulty:</strong> Beginner | <strong>Time:</strong> 1 week</p>
+                    <p><strong>Description:</strong> Build a tool to analyze password strength and manage passwords securely.</p>
+                    <ul>
+                        <li>Check password strength against common patterns</li>
+                        <li>Implement password generation with customizable rules</li>
+                        <li>Store passwords encrypted (AES-256)</li>
+                        <li>Add breach checking using HaveIBeenPwned API</li>
+                        <li><strong>Skills:</strong> Cryptography, Python, API integration</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <h3>📊 Project 4: Log Analysis & SIEM Dashboard</h3>
+                    <p><strong>Difficulty:</strong> Intermediate | <strong>Time:</strong> 2-3 weeks</p>
+                    <p><strong>Description:</strong> Create a log analysis tool with visualization dashboard.</p>
+                    <ul>
+                        <li>Parse various log formats (Apache, SSH, Windows Event logs)</li>
+                        <li>Detect suspicious patterns (brute force, port scans)</li>
+                        <li>Create alerts for security events</li>
+                        <li>Build a web dashboard for visualization</li>
+                        <li><strong>Skills:</strong> Log analysis, Python, Data visualization, Pattern recognition</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <h3>🛡️ Project 5: Firewall Rule Analyzer</h3>
+                    <p><strong>Difficulty:</strong> Intermediate | <strong>Time:</strong> 2 weeks</p>
+                    <p><strong>Description:</strong> Tool to analyze and optimize firewall rules.</p>
+                    <ul>
+                        <li>Parse firewall configurations (iptables, pfSense)</li>
+                        <li>Identify redundant or conflicting rules</li>
+                        <li>Detect overly permissive rules</li>
+                        <li>Suggest optimizations</li>
+                        <li><strong>Skills:</strong> Networking, Firewall concepts, Python</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <h3>🕵️ Project 6: Malware Analysis Sandbox</h3>
+                    <p><strong>Difficulty:</strong> Advanced | <strong>Time:</strong> 3-4 weeks</p>
+                    <p><strong>Description:</strong> Build an automated malware analysis environment.</p>
+                    <ul>
+                        <li>Set up isolated VM environment</li>
+                        <li>Automate static analysis (file hashes, strings, PE headers)</li>
+                        <li>Implement basic dynamic analysis (process monitoring, network traffic)</li>
+                        <li>Generate analysis reports</li>
+                        <li><strong>Skills:</strong> Malware analysis, Virtualization, Python, System internals</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <h3>🎯 Project 7: Phishing Detection System</h3>
+                    <p><strong>Difficulty:</strong> Intermediate | <strong>Time:</strong> 2-3 weeks</p>
+                    <p><strong>Description:</strong> ML-based system to detect phishing emails and websites.</p>
+                    <ul>
+                        <li>Collect dataset of legitimate and phishing emails/URLs</li>
+                        <li>Extract features (URL patterns, email headers, content analysis)</li>
+                        <li>Train ML model (Random Forest, Neural Network)</li>
+                        <li>Build browser extension or email plugin</li>
+                        <li><strong>Skills:</strong> Machine Learning, Python, NLP, Web development</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <h3>☁️ Project 8: Cloud Security Auditor</h3>
+                    <p><strong>Difficulty:</strong> Intermediate | <strong>Time:</strong> 2 weeks</p>
+                    <p><strong>Description:</strong> Tool to audit AWS/Azure security configurations.</p>
+                    <ul>
+                        <li>Check for publicly accessible S3 buckets</li>
+                        <li>Audit IAM policies for overly permissive access</li>
+                        <li>Identify unencrypted resources</li>
+                        <li>Generate compliance reports</li>
+                        <li><strong>Skills:</strong> Cloud platforms (AWS/Azure), Python, APIs</li>
+                    </ul>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>🏆 Additional Practice Platforms</h3>
+                    <ul>
+                        <li><strong>TryHackMe:</strong> Guided learning paths with hands-on labs</li>
+                        <li><strong>HackTheBox:</strong> Real-world penetration testing challenges</li>
+                        <li><strong>PentesterLab:</strong> Web application security exercises</li>
+                        <li><strong>OverTheWire:</strong> Wargames for learning security concepts</li>
+                        <li><strong>CTFtime:</strong> Participate in Capture The Flag competitions</li>
+                        <li><strong>VulnHub:</strong> Vulnerable VMs for practice</li>
+                        <li><strong>PortSwigger Web Security Academy:</strong> Free web security training</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- JOBS TAB -->
+            <div id="jobs" class="tab-content">
+                <div class="highlight-box">
+                    <h3>🎯 Entry-Level Cybersecurity Job Roles</h3>
+                    <p>These roles are accessible to freshers with the right skills and certifications.</p>
+                </div>
+
+                <div class="job-role">
+                    <h3>🔍 1. Security Analyst / SOC Analyst</h3>
+                    <div class="salary-range">₹3-6 LPA (India) | $50k-70k (US)</div>
+                    <p><strong>Description:</strong> Monitor security systems, analyze alerts, and respond to security incidents.</p>
+                    <h4>Key Responsibilities:</h4>
+                    <ul>
+                        <li>Monitor SIEM dashboards for security events</li>
+                        <li>Investigate and triage security alerts</li>
+                        <li>Perform log analysis and correlation</li>
+                        <li>Document incidents and create reports</li>
+                        <li>Assist in incident response activities</li>
+                    </ul>
+                    <h4>Required Skills:</h4>
+                    <ul>
+                        <li>SIEM tools (Splunk, QRadar, ELK)</li>
+                        <li>Log analysis and threat detection</li>
+                        <li>Network protocols and security</li>
+                        <li>Basic scripting (Python, PowerShell)</li>
+                        <li>Incident response fundamentals</li>
+                    </ul>
+                </div>
+
+                <div class="job-role">
+                    <h3>🛡️ 2. Vulnerability Assessment Analyst</h3>
+                    <div class="salary-range">₹3.5-6.5 LPA (India) | $55k-75k (US)</div>
+                    <p><strong>Description:</strong> Identify and assess security vulnerabilities in systems and applications.</p>
+                    <h4>Key Responsibilities:</h4>
+                    <ul>
+                        <li>Conduct vulnerability scans using automated tools</li>
+                        <li>Analyze scan results and prioritize findings</li>
+                        <li>Verify and validate vulnerabilities</li>
+                        <li>Create detailed vulnerability reports</li>
+                        <li>Track remediation efforts</li>
+                    </ul>
+                    <h4>Required Skills:</h4>
+                    <ul>
+                        <li>Vulnerability scanning tools (Nessus, Qualys, OpenVAS)</li>
+                        <li>Understanding of CVE and CVSS scoring</li>
+                        <li>Network and web application security</li>
+                        <li>Report writing and documentation</li>
+                        <li>Basic penetration testing knowledge</li>
+                    </ul>
+                </div>
+
+                <div class="job-role">
+                    <h3>🔐 3. Junior Penetration Tester</h3>
+                    <div class="salary-range">₹4-7 LPA (India) | $60k-80k (US)</div>
+                    <p><strong>Description:</strong> Perform authorized security testing to identify vulnerabilities.</p>
+                    <h4>Key Responsibilities:</h4>
+                    <ul>
+                        <li>Conduct penetration tests on web applications and networks</li>
+                        <li>Exploit identified vulnerabilities ethically</li>
+                        <li>Document findings with proof-of-concept</li>
+                        <li>Provide remediation recommendations</li>
+                        <li>Stay updated on latest attack techniques</li>
+                    </ul>
+                    <h4>Required Skills:</h4>
+                    <ul>
+                        <li>Penetration testing tools (Metasploit, Burp Suite, Nmap)</li>
+                        <li>OWASP Top 10 and common vulnerabilities</li>
+                        <li>Scripting and exploit development</li>
+                        <li>Web application and network security</li>
+                        <li>Report writing and communication</li>
+                    </ul>
+                </div>
+
+                <div class="job-role">
+                    <h3>💻 4. Application Security Engineer</h3>
+                    <div class="salary-range">₹4-8 LPA (India) | $65k-85k (US)</div>
+                    <p><strong>Description:</strong> Ensure applications are developed and deployed securely.</p>
+                    <h4>Key Responsibilities:</h4>
+                    <ul>
+                        <li>Perform security code reviews</li>
+                        <li>Conduct application security testing (SAST/DAST)</li>
+                        <li>Work with developers to fix security issues</li>
+                        <li>Implement security in CI/CD pipelines</li>
+                        <li>Develop secure coding guidelines</li>
+                    </ul>
+                    <h4>Required Skills:</h4>
+                    <ul>
+                        <li>Programming languages (Java, Python, JavaScript, C#)</li>
+                        <li>Secure coding practices</li>
+                        <li>SAST/DAST tools (SonarQube, Checkmarx, Fortify)</li>
+                        <li>OWASP guidelines and web security</li>
+                        <li>DevSecOps concepts</li>
+                    </ul>
+                </div>
+
+                <div class="job-role">
+                    <h3>☁️ 5. Cloud Security Analyst</h3>
+                    <div class="salary-range">₹4.5-8 LPA (India) | $70k-90k (US)</div>
+                    <p><strong>Description:</strong> Secure cloud infrastructure and monitor cloud environments.</p>
+                    <h4>Key Responsibilities:</h4>
+                    <ul>
+                        <li>Monitor cloud security posture</li>
+                        <li>Configure and manage cloud security tools</li>
+                        <li>Implement IAM policies and access controls</li>
+                        <li>Conduct cloud security assessments</li>
+                        <li>Ensure compliance with security standards</li>
+                    </ul>
+                    <h4>Required Skills:</h4>
+                    <ul>
+                        <li>Cloud platforms (AWS, Azure, GCP)</li>
+                        <li>Cloud security services (AWS Security Hub, Azure Security Center)</li>
+                        <li>IAM and access management</li>
+                        <li>Container security (Docker, Kubernetes)</li>
+                        <li>Compliance frameworks (CIS, NIST)</li>
+                    </ul>
+                </div>
+
+                <div class="job-role">
+                    <h3>🔧 6. Security Operations Engineer</h3>
+                    <div class="salary-range">₹3.5-7 LPA (India) | $55k-75k (US)</div>
+                    <p><strong>Description:</strong> Maintain and optimize security infrastructure and tools.</p>
+                    <h4>Key Responsibilities:</h4>
+                    <ul>
+                        <li>Deploy and maintain security tools (SIEM, IDS/IPS, firewalls)</li>
+                        <li>Automate security operations tasks</li>
+                        <li>Tune security systems to reduce false positives</li>
+                        <li>Create security monitoring use cases</li>
+                        <li>Collaborate with IT teams on security implementations</li>
+                    </ul>
+                    <h4>Required Skills:</h4>
+                    <ul>
+                        <li>Security tools administration</li>
+                        <li>Scripting and automation (Python, Bash)</li>
+                        <li>Network security devices</li>
+                        <li>Linux/Windows system administration</li>
+                        <li>Security architecture understanding</li>
+                    </ul>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>💡 Tips for Landing Your First Job</h3>
+                    <ul>
+                        <li><strong>Build a Portfolio:</strong> GitHub with security projects, blog posts, CTF writeups</li>
+                        <li><strong>Get Certified:</strong> At least one entry-level certification (Security+, CEH, or equivalent)</li>
+                        <li><strong>Network:</strong> Attend security conferences, join local security groups, engage on LinkedIn</li>
+                        <li><strong>Contribute:</strong> Open-source security projects, bug bounty programs</li>
+                        <li><strong>Stay Current:</strong> Follow security news, blogs, and researchers</li>
+                        <li><strong>Practice:</strong> TryHackMe, HackTheBox, CTF competitions</li>
+                        <li><strong>Internships:</strong> Apply for security internships to gain experience</li>
+                        <li><strong>Tailor Resume:</strong> Highlight relevant projects and skills for each application</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- CERTIFICATIONS TAB -->
+            <div id="certifications" class="tab-content">
+                <div class="highlight-box">
+                    <h3>📜 Cybersecurity Certifications Roadmap</h3>
+                    <p>Certifications validate your knowledge and significantly improve job prospects. Start with entry-level and progress based on your career path.</p>
+                </div>
+
+                <h2 style="color: #1e3c72; margin: 30px 0 20px 0;">🎯 Entry-Level Certifications (Start Here)</h2>
+
+                <div class="cert-card">
+                    <h4>CompTIA Security+ (SY0-601)</h4>
+                    <p><strong>Cost:</strong> $370 | <strong>Difficulty:</strong> Beginner | <strong>Study Time:</strong> 2-3 months</p>
+                    <p><strong>Why Get It:</strong> Most recognized entry-level certification, covers security fundamentals comprehensively.</p>
+                    <p><strong>Topics:</strong> Threats, attacks, vulnerabilities, architecture, implementation, operations, governance</p>
+                    <p><strong>Best For:</strong> Complete beginners, SOC Analyst, Security Analyst roles</p>
+                </div>
+
+                <div class="cert-card">
+                    <h4>Certified Ethical Hacker (CEH) v12</h4>
+                    <p><strong>Cost:</strong> $1,199 (exam) | <strong>Difficulty:</strong> Beginner-Intermediate | <strong>Study Time:</strong> 3-4 months</p>
+                    <p><strong>Why Get It:</strong> Widely recognized, covers hacking techniques and tools.</p>
+                    <p><strong>Topics:</strong> Footprinting, scanning, enumeration, system hacking, malware, social engineering</p>
+                    <p><strong>Best For:</strong> Penetration testing, ethical hacking roles</p>
+                </div>
+
+                <div class="cert-card">
+                    <h4>CompTIA CySA+ (Cybersecurity Analyst)</h4>
+                    <p><strong>Cost:</strong> $370 | <strong>Difficulty:</strong> Intermediate | <strong>Study Time:</strong> 2-3 months</p>
+                    <p><strong>Why Get It:</strong> Focuses on threat detection and response, perfect for SOC roles.</p>
+                    <p><strong>Topics:</strong> Threat management, vulnerability management, incident response, security architecture</p>
+                    <p><strong>Best For:</strong> SOC Analyst, Threat Analyst, Security Operations roles</p>
+                </div>
+
+                <div class="cert-card">
+                    <h4>GIAC Security Essentials (GSEC)</h4>
+                    <p><strong>Cost:</strong> $2,499 (with training) | <strong>Difficulty:</strong> Intermediate | <strong>Study Time:</strong> 3-4 months</p>
+                    <p><strong>Why Get It:</strong> Highly respected, comprehensive security knowledge validation.</p>
+                    <p><strong>Topics:</strong> Access control, cryptography, incident handling, network security</p>
+                    <p><strong>Best For:</strong> Security practitioners, system administrators moving to security</p>
+                </div>
+
+                <h2 style="color: #1e3c72; margin: 30px 0 20px 0;">🚀 Intermediate Certifications (After 1-2 Years)</h2>
+
+                <div class="cert-card" style="border-left-color: #667eea;">
+                    <h4>Offensive Security Certified Professional (OSCP)</h4>
+                    <p><strong>Cost:</strong> $1,649 | <strong>Difficulty:</strong> Advanced | <strong>Study Time:</strong> 4-6 months</p>
+                    <p><strong>Why Get It:</strong> Hands-on penetration testing certification, highly valued in industry.</p>
+                    <p><strong>Topics:</strong> Penetration testing methodology, exploitation, privilege escalation, reporting</p>
+                    <p><strong>Best For:</strong> Penetration Testers, Red Team members</p>
+                </div>
+
+                <div class="cert-card" style="border-left-color: #667eea;">
+                    <h4>GIAC Certified Incident Handler (GCIH)</h4>
+                    <p><strong>Cost:</strong> $2,499 | <strong>Difficulty:</strong> Intermediate | <strong>Study Time:</strong> 3-4 months</p>
+                    <p><strong>Why Get It:</strong> Focuses on incident response and handling.</p>
+                    <p><strong>Topics:</strong> Incident handling, computer crime investigation, hacker tools and techniques</p>
+                    <p><strong>Best For:</strong> Incident Responders, SOC Analysts</p>
+                </div>
+
+                <div class="cert-card" style="border-left-color: #667eea;">
+                    <h4>Certified Information Systems Security Professional (CISSP)</h4>
+                    <p><strong>Cost:</strong> $749 | <strong>Difficulty:</strong> Advanced | <strong>Study Time:</strong> 4-6 months</p>
+                    <p><strong>Why Get It:</strong> Gold standard for security professionals, management-focused.</p>
+                    <p><strong>Topics:</strong> 8 domains covering all aspects of information security</p>
+                    <p><strong>Best For:</strong> Security managers, consultants (requires 5 years experience or 4 with waiver)</p>
+                </div>
+
+                <h2 style="color: #1e3c72; margin: 30px 0 20px 0;">☁️ Cloud Security Certifications</h2>
+
+                <div class="cert-card" style="border-left-color: #ff9900;">
+                    <h4>AWS Certified Security - Specialty</h4>
+                    <p><strong>Cost:</strong> $300 | <strong>Difficulty:</strong> Intermediate | <strong>Study Time:</strong> 2-3 months</p>
+                    <p><strong>Why Get It:</strong> Validates AWS security expertise.</p>
+                    <p><strong>Best For:</strong> Cloud Security Engineers, AWS security roles</p>
+                </div>
+
+                <div class="cert-card" style="border-left-color: #0078d4;">
+                    <h4>Microsoft Certified: Azure Security Engineer Associate</h4>
+                    <p><strong>Cost:</strong> $165 | <strong>Difficulty:</strong> Intermediate | <strong>Study Time:</strong> 2-3 months</p>
+                    <p><strong>Why Get It:</strong> Validates Azure security skills.</p>
+                    <p><strong>Best For:</strong> Azure security roles, cloud security engineers</p>
+                </div>
+
+                <h2 style="color: #1e3c72; margin: 30px 0 20px 0;">🎓 Specialized Certifications</h2>
+
+                <div class="cert-card" style="border-left-color: #764ba2;">
+                    <h4>Certified Application Security Engineer (CASE)</h4>
+                    <p><strong>Cost:</strong> $1,299 | <strong>Difficulty:</strong> Intermediate | <strong>Study Time:</strong> 3-4 months</p>
+                    <p><strong>Best For:</strong> Application Security Engineers, Secure Developers</p>
+                </div>
+
+                <div class="cert-card" style="border-left-color: #764ba2;">
+                    <h4>GIAC Web Application Penetration Tester (GWAPT)</h4>
+                    <p><strong>Cost:</strong> $2,499 | <strong>Difficulty:</strong> Intermediate | <strong>Study Time:</strong> 3-4 months</p>
+                    <p><strong>Best For:</strong> Web application penetration testers</p>
+                </div>
+
+                <div class="cert-card" style="border-left-color: #764ba2;">
+                    <h4>Certified Cloud Security Professional (CCSP)</h4>
+                    <p><strong>Cost:</strong> $599 | <strong>Difficulty:</strong> Advanced | <strong>Study Time:</strong> 4-5 months</p>
+                    <p><strong>Best For:</strong> Cloud security architects, cloud security engineers</p>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>📋 Recommended Certification Path for Freshers</h3>
+                    <ol style="margin-left: 20px; margin-top: 10px;">
+                        <li><strong>Start:</strong> CompTIA Security+ (Foundation)</li>
+                        <li><strong>Then Choose Based on Interest:</strong>
+                            <ul style="margin-left: 20px; margin-top: 5px;">
+                                <li><strong>Offensive Path:</strong> CEH → OSCP</li>
+                                <li><strong>Defensive Path:</strong> CySA+ → GCIH</li>
+                                <li><strong>Cloud Path:</strong> AWS/Azure Security Certification</li>
+                                <li><strong>AppSec Path:</strong> CASE or GWAPT</li>
+                            </ul>
+                        </li>
+                        <li><strong>Long-term Goal:</strong> CISSP (after gaining experience)</li>
+                    </ol>
+                </div>
+
+                <div class="resource-section">
+                    <h3>💰 Free/Low-Cost Alternatives</h3>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <strong>Google Cybersecurity Professional Certificate</strong>
+                            <p>Coursera - $49/month, beginner-friendly</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>IBM Cybersecurity Analyst Professional Certificate</strong>
+                            <p>Coursera - $49/month, covers SOC analyst skills</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Cisco CyberOps Associate</strong>
+                            <p>$300, focuses on SOC operations</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>eLearnSecurity Junior Penetration Tester (eJPT)</strong>
+                            <p>$249, hands-on pentesting certification</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RESOURCES TAB -->
+            <div id="resources" class="tab-content">
+                <div class="highlight-box">
+                    <h3>📚 Learning Resources</h3>
+                    <p>Curated list of the best free and paid resources to learn cybersecurity.</p>
+                </div>
+
+                <h2 style="color: #1e3c72; margin: 30px 0 20px 0;">🎓 Online Learning Platforms</h2>
+
+                <div class="resource-section">
+                    <h3>Hands-On Practice Platforms</h3>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <strong>TryHackMe</strong>
+                            <p>Guided learning paths, beginner-friendly, free tier available</p>
+                            <p>🔗 tryhackme.com</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>HackTheBox</strong>
+                            <p>Real-world pentesting challenges, CTF-style, free tier</p>
+                            <p>🔗 hackthebox.com</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>PortSwigger Web Security Academy</strong>
+                            <p>Free web application security training, excellent for OWASP Top 10</p>
+                            <p>🔗 portswigger.net/web-security</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>PentesterLab</strong>
+                            <p>Web penetration testing exercises, $20/month</p>
+                            <p>🔗 pentesterlab.com</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>OverTheWire</strong>
+                            <p>Free wargames for learning security concepts</p>
+                            <p>🔗 overthewire.org</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>VulnHub</strong>
+                            <p>Free vulnerable VMs for practice</p>
+                            <p>🔗 vulnhub.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resource-section" style="border-left-color: #667eea; background: #e7f3ff;">
+                    <h3>Video Courses & Tutorials</h3>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <strong>Cybrary</strong>
+                            <p>Free cybersecurity courses, certification prep</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Professor Messer (YouTube)</strong>
+                            <p>Free CompTIA Security+ training videos</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>John Hammond (YouTube)</strong>
+                            <p>CTF walkthroughs, malware analysis, security tutorials</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>IppSec (YouTube)</strong>
+                            <p>HackTheBox walkthroughs and pentesting techniques</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Udemy</strong>
+                            <p>Affordable courses (wait for sales, $10-15), CEH, Security+, ethical hacking</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Pluralsight</strong>
+                            <p>Professional security courses, $29/month</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 style="color: #1e3c72; margin: 30px 0 20px 0;">📖 Books (Must Read)</h2>
+
+                <div class="resource-section" style="border-left-color: #28a745; background: #d4edda;">
+                    <h3>Essential Reading</h3>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <strong>"The Web Application Hacker's Handbook"</strong>
+                            <p>By Dafydd Stuttard - Bible for web security</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>"Hacking: The Art of Exploitation"</strong>
+                            <p>By Jon Erickson - Understanding how exploits work</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>"Practical Malware Analysis"</strong>
+                            <p>By Michael Sikorski - Malware analysis fundamentals</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>"The Hacker Playbook 3"</strong>
+                            <p>By Peter Kim - Practical pentesting techniques</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>"Metasploit: The Penetration Tester's Guide"</strong>
+                            <p>By David Kennedy - Mastering Metasploit</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>"Blue Team Handbook"</strong>
+                            <p>By Don Murdoch - Incident response and defense</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 style="color: #1e3c72; margin: 30px 0 20px 0;">🔧 Essential Tools to Learn</h2>
+
+                <div class="resource-section" style="border-left-color: #dc3545; background: #f8d7da;">
+                    <h3>Security Tools Arsenal</h3>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <strong>Kali Linux</strong>
+                            <p>Primary OS for security testing, comes with 600+ tools</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Burp Suite</strong>
+                            <p>Web application security testing (Community Edition free)</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Metasploit Framework</strong>
+                            <p>Exploitation framework, penetration testing</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Wireshark</strong>
+                            <p>Network protocol analyzer, packet capture</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Nmap</strong>
+                            <p>Network scanning and discovery</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>OWASP ZAP</strong>
+                            <p>Free web application security scanner</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 style="color: #1e3c72; margin: 30px 0 20px 0;">🌐 Communities & Forums</h2>
+
+                <div class="resource-section" style="border-left-color: #17a2b8; background: #d1ecf1;">
+                    <h3>Join These Communities</h3>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <strong>Reddit</strong>
+                            <p>r/cybersecurity, r/netsec, r/AskNetsec, r/HowToHack</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Discord Servers</strong>
+                            <p>TryHackMe, HackTheBox, InfoSec community servers</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Twitter/X</strong>
+                            <p>Follow security researchers, #infosec, #cybersecurity</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>LinkedIn</strong>
+                            <p>Join cybersecurity groups, follow industry leaders</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Stack Exchange - Information Security</strong>
+                            <p>Q&A for security professionals</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Local Security Meetups</strong>
+                            <p>OWASP chapters, BSides conferences, local hacker meetups</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 style="color: #1e3c72; margin: 30px 0 20px 0;">📰 Stay Updated</h2>
+
+                <div class="resource-section">
+                    <h3>News & Blogs</h3>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <strong>Krebs on Security</strong>
+                            <p>In-depth security news and investigations</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>The Hacker News</strong>
+                            <p>Latest cybersecurity news and vulnerabilities</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Bleeping Computer</strong>
+                            <p>Security news, malware analysis</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Dark Reading</strong>
+                            <p>Enterprise security news and analysis</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>SANS Internet Storm Center</strong>
+                            <p>Daily security updates and threat intelligence</p>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Security Weekly Podcasts</strong>
+                            <p>Weekly security discussions and interviews</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>🎯 Daily Learning Routine</h3>
+                    <ul style="margin-left: 20px; margin-top: 10px;">
+                        <li><strong>Morning (30 min):</strong> Read security news (The Hacker News, Reddit r/netsec)</li>
+                        <li><strong>Study (2-3 hours):</strong> Work through structured course or certification prep</li>
+                        <li><strong>Practice (1-2 hours):</strong> TryHackMe/HackTheBox challenges or personal projects</li>
+                        <li><strong>Evening (30 min):</strong> Watch security YouTube videos or read blog posts</li>
+                        <li><strong>Weekend:</strong> Longer projects, CTF competitions, or deep dives into topics</li>
+                    </ul>
+                </div>
+
+                <div class="highlight-box" style="background: #fff3cd; border-left-color: #ffc107;">
+                    <h3>⚡ Quick Start Action Plan</h3>
+                    <ol style="margin-left: 20px; margin-top: 10px;">
+                        <li>Set up a home lab (VirtualBox + Kali Linux + vulnerable VMs)</li>
+                        <li>Start TryHackMe "Complete Beginner" path (free)</li>
+                        <li>Learn Python basics (Codecademy or freeCodeCamp)</li>
+                        <li>Complete PortSwigger Web Security Academy (free)</li>
+                        <li>Start studying for CompTIA Security+ (Professor Messer videos)</li>
+                        <li>Build your first security project and put it on GitHub</li>
+                        <li>Join security communities on Discord and Reddit</li>
+                        <li>Apply for internships or entry-level positions</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.nav-tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
